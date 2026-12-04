@@ -465,8 +465,8 @@ catalogs:
       specifier: 10.6.0
       version: 10.6.0
     dompurify:
-      specifier: 3.4.17
-      version: 3.4.17
+      specifier: 3.5.0
+      version: 3.5.0
     echarts:
       specifier: 6.1.0
       version: 6.1.0
@@ -1622,7 +1622,7 @@ importers:
         version: 10.6.0
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.17
+        version: 3.5.0
       echarts:
         specifier: 'catalog:'
         version: 6.1.0
@@ -6438,8 +6438,8 @@ packages:
     resolution: {integrity: sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==}
     engines: {node: '>= 4'}
 
-  dompurify@3.4.17:
-    resolution: {integrity: sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==}
+  dompurify@3.5.0:
+    resolution: {integrity: sha512-LYC0ZkE8P1V42JsRYTwMdme/2ET8SpOc5AA2eOFjP/IadvRd2fwiT4TVz5vkfy0XUx12aS2UaRkTnfVPNOv9vw==}
 
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
@@ -13514,7 +13514,7 @@ snapshots:
     dependencies:
       domelementtype: 2.3.0
 
-  dompurify@3.4.17:
+  dompurify@3.5.0:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -17340,7 +17340,7 @@ time:
   date-fns@4.4.0: '2026-05-29T23:23:42.628Z'
   dayjs@1.11.23: '2026-08-17T11:52:35.217Z'
   decimal.js@10.6.0: '2025-07-06T22:50:38.844Z'
-  dompurify@3.4.17: '2026-10-12T12:41:28.880Z'
+  dompurify@3.5.0: '2026-11-22T14:32:04.961Z'
   echarts-for-react@3.0.6: '2026-01-21T04:38:21.243Z'
   echarts@6.1.0: '2026-05-19T17:52:11.076Z'
   elkjs@0.12.0: '2026-07-17T08:07:54.693Z'
